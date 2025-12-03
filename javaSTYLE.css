@@ -1,0 +1,67 @@
+body {
+	background-color:lightblue ;
+	min-height: 960px;
+	font-family: Times New Roman;
+    margin: 0; 
+}
+
+.box {
+	min-height: 120px;
+	font-size: 16px;
+	overflow: auto;
+    border: 1px solid #000; 
+    background: rgba(255, 255, 255, 0.5);
+    margin: 5px;
+    padding: 10px;
+    position: relative; 
+}
+
+.picture {
+    max-width: 100%; 
+    height: auto;
+}
+
+.Mainline { text-align: center; }
+.Endline { text-align: center; }
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.middle-wrapper { display: flex; flex-direction: row; }
+.left-column { display: flex; flex-direction: column; flex: 3; }
+.top-row { display: flex; flex-direction: row; }
+#box2 { flex: 1; } 
+#box3 { flex: 2; } 
+#box4 { flex: 1; }
+
+.lab-form { margin-top: 15px; border-top: 1px dashed #333; padding-top: 10px; }
+.lab-input { display: block; margin: 5px 0; width: 90%; padding: 5px; }
+.lab-btn { margin: 5px 0; padding: 5px 10px; cursor: pointer; background: #eee; border: 1px solid #333; }
+.lab-btn:hover { background: #ccc; }
+
+
+.zebra-list { padding: 0; list-style-type: decimal; list-style-position: inside; }
+.zebra-list li { padding: 5px; border-bottom: 1px solid #ddd; }
+.zebra-list li:nth-child(even) { background-color: black; color: white; }
+.zebra-list li:nth-child(odd) { background-color: white; color: black; }
+
+.edit-link {
+    display: block;
+    color: blue;
+    font-size: 12px;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-top: 10px;
+    text-align: right;
+}
+
+@media screen and (max-width: 768px) {
+    .middle-wrapper { flex-direction: column; }
+    .top-row { flex-direction: column; }
+    .left-column, #box2, #box3, #box4 { width: auto; flex: none; }
+    .box { min-height: auto; }
+}
